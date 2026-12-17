@@ -1,0 +1,12 @@
+{
+  "name": "OpenPaymentReminder",
+  "slug": "openpaymentreminder",
+  "tagline": "Polite-to-firm payment reminder sequence with UPI details and tracker CSV.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://growinsta.alltoolfree.site",
+  "related_page": "https://growinsta.alltoolfree.site",
+  "primary": "#9333ea",
+  "accent": "#f3e8ff",
+  "initials": "OP"
+}

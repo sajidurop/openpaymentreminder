@@ -1,0 +1,17 @@
+{
+  "name": "openpaymentreminder",
+  "version": "1.0.0",
+  "description": "OpenPaymentReminder: Polite-to-firm payment reminder sequence with UPI details and tracker CSV. In simple words: enter customer and amount; get reminders that get you paid without fights. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "payment reminder message",
+    "upi payment reminder",
+    "pending payment dm"
+  ]
+}
